@@ -79,6 +79,3 @@ heart-disease-prediction/
 - Hyperparameter Tuning
 - Model Deployment using Streamlit
 
-## Reference
-This project implementation was inspired by the GeeksforGeeks tutorial:
-https://www.geeksforgeeks.org/machine-learning/ml-heart-disease-prediction-using-logistic-regression/
